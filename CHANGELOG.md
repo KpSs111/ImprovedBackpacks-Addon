@@ -8,7 +8,7 @@
 - Fixed client/server pocket-capacity mismatches in multiplayer.
 - Fixed cauldron tanning not consuming one complete ingredient set per hide.
 - Fixed obsolete bundled HitWithAxe scripts remaining after the mod is removed; user-edited scripts are preserved.
-- Crafting recipes for multicolored backpacks are available at the workbench.
+- Recipes for crafting colored backpacks at a workbench have been removed.
 
 ## **1.1.0 — December 4, 2026**
 
