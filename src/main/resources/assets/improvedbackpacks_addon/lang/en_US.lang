@@ -1,0 +1,29 @@
+tile.improvedbackpacks_addon.sewing_table.name=Sewing Table
+item.improvedbackpacks_addon.sewing_spool.name=Sewing Spool
+item.improvedbackpacks_addon.tiny_pocket.name=Small Pocket
+item.improvedbackpacks_addon.medium_pocket.name=Medium Pocket
+item.improvedbackpacks_addon.large_pocket.name=Large Pocket
+container.improvedbackpacks_addon.sewing_table=Sewing Table
+jei.category.improvedbackpacks_addon.sewing_table=Sewing Table
+tooltip.improvedbackpacks_addon.pocket_slots=Adds %s inventory slots
+tooltip.improvedbackpacks_addon.pocket_limit=Maximum on one backpack: %s
+tooltip.improvedbackpacks_addon.pocket_sewing=Can be sewn onto a backpack at the Sewing Table
+itemGroup.improvedbackpacks_addon=Improved Backpacks Addon
+
+tooltip.improvedbackpacks_addon.backpack.tiny_pockets=Small pockets: %s/%s
+tooltip.improvedbackpacks_addon.backpack.medium_pockets=Medium pockets: %s/%s
+tooltip.improvedbackpacks_addon.backpack.large_pockets=Large pockets: %s/%s
+tooltip.improvedbackpacks_addon.backpack.rename=Sneak + Right-click air to rename
+tooltip.improvedbackpacks_addon.backpack.place=Sneak + Right-click a block to place
+
+gui.improvedbackpacks_addon.config=Addon Settings
+gui.improvedbackpacks_addon.original_config=Improved Backpacks Settings
+gui.improvedbackpacks_addon.original_config_missing=Could not find the original mod configuration.
+
+item.improvedbackpacks_addon.raw_hide.name=Raw Hide
+item.improvedbackpacks_addon.cleaned_hide.name=Cleaned Hide
+item.improvedbackpacks_addon.washed_hide.name=Washed Hide
+
+jei.description.improvedbackpacks_addon.washed_cleaned_hide=Wash a cleaned hide in a water-filled cauldron to obtain a hide.
+jei.description.improvedbackpacks_addon.tanned_leather_leather_bonemeal=Soak leather in a water-filled cauldron with bone meal and charcoal to obtain tanned leather.
+jei.description.improvedbackpacks_addon.tanned_leather_leather_bark=Soak leather in a water-filled cauldron with tree bark to obtain tanned leather.

@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "improvedbackpacks_addon",
+    "name": "Improved Backpacks Addon",
+    "description": "Adds a sewing table, configurable pocket upgrades, and a multi-step leather processing system to Improved Backpacks 1.12.2.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/KpSs111/ImprovedBackpacks-Addon",
+    "authorList": ["KpSs111"],
+    "credits": "Requires Improved Backpacks 1.12.2.",
+    "dependencies": ["improvedbackpacks"]
+  }
+]

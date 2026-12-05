@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "facing=north,level=0": { "model": "improvedbackpacks_addon:sewing_spool" },
+    "facing=east,level=0": { "model": "improvedbackpacks_addon:sewing_spool", "y": 90 },
+    "facing=south,level=0": { "model": "improvedbackpacks_addon:sewing_spool", "y": 180 },
+    "facing=west,level=0": { "model": "improvedbackpacks_addon:sewing_spool", "y": 270 },
+
+    "facing=north,level=1": { "model": "improvedbackpacks_addon:sewing_spool_1" },
+    "facing=east,level=1": { "model": "improvedbackpacks_addon:sewing_spool_1", "y": 90 },
+    "facing=south,level=1": { "model": "improvedbackpacks_addon:sewing_spool_1", "y": 180 },
+    "facing=west,level=1": { "model": "improvedbackpacks_addon:sewing_spool_1", "y": 270 },
+
+    "facing=north,level=2": { "model": "improvedbackpacks_addon:sewing_spool_0" },
+    "facing=east,level=2": { "model": "improvedbackpacks_addon:sewing_spool_0", "y": 90 },
+    "facing=south,level=2": { "model": "improvedbackpacks_addon:sewing_spool_0", "y": 180 },
+    "facing=west,level=2": { "model": "improvedbackpacks_addon:sewing_spool_0", "y": 270 }
+  }
+}

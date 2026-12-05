@@ -1,0 +1,82 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        mavenCentral()
+    }
+    dependencies {
+        // Forge 1.12.2 artifacts now use UserDev 3; ForgeGradle 2.3 cannot consume them.
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.+'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'eclipse'
+
+version = '1.1.2'
+group = 'ru.kpss111.improvedbackpacksaddon'
+archivesBaseName = 'ImprovedBackpacks-Addon'
+
+sourceCompatibility = targetCompatibility = '1.8'
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+        }
+        server {
+            workingDirectory project.file('run')
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.blamejared.com' }
+    maven { url = 'https://dvs1.progwml6.com/files/maven' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+    compile fg.deobf('mezz.jei:jei_1.12.2:4.16.1.302')
+    compileOnly fg.deobf('CraftTweaker2:CraftTweaker2-MC1120-Main:1.12-4.1.20.698')
+    compileOnly 'CraftTweaker2:CraftTweaker2-API:4.1.20.698'
+    compileOnly 'CraftTweaker2:ZenScript:4.1.20.698'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'mcversion', '1.12.2'
+
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version, 'mcversion': '1.12.2'
+    }
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
+
+jar {
+    // Package the repository changelog and third-party notices at the JAR root.
+    from(rootProject.file('CHANGELOG.md'))
+    from(rootProject.file('THIRD_PARTY_NOTICES.md'))
+    from(rootProject.file('LICENSES/HitWithAxe-MIT.txt')) {
+        into 'licenses'
+    }
+
+    manifest {
+        attributes(
+                'FMLCorePlugin': 'ru.kpss111.improvedbackpacksaddon.core.PocketCorePlugin',
+                'FMLCorePluginContainsFMLMod': 'true',
+                'FMLCorePluginForceLoad': 'true',
+                'ForceLoadAsMod': 'true',
+                'Specification-Title': 'ImprovedBackpacks-Addon',
+                'Specification-Vendor': 'KpSs111',
+                'Specification-Version': '1',
+                'Implementation-Title': project.name,
+                'Implementation-Version': project.version
+        )
+    }
+}

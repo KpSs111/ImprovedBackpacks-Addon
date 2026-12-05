@@ -1,0 +1,32 @@
+tile.improvedbackpacks_addon.sewing_table.name=Швейный стол
+container.improvedbackpacks_addon.sewing_table=Швейный стол
+jei.category.improvedbackpacks_addon.sewing_table=Швейный стол
+
+item.improvedbackpacks_addon.sewing_spool.name=Швейная катушка
+item.improvedbackpacks_addon.tiny_pocket.name=Малый карман
+item.improvedbackpacks_addon.medium_pocket.name=Средний карман
+item.improvedbackpacks_addon.large_pocket.name=Большой карман
+item.improvedbackpacks.bound_leather.name=Переплетённая дублёная кожа
+item.improvedbackpacks_addon.raw_hide.name=Сырая шкура
+item.improvedbackpacks_addon.cleaned_hide.name=Очищенная шкура
+item.improvedbackpacks_addon.washed_hide.name=Вымытая шкура
+
+tooltip.improvedbackpacks_addon.pocket_slots=Добавляет слотов инвентаря: %s
+tooltip.improvedbackpacks_addon.pocket_limit=Максимум на одном рюкзаке: %s
+tooltip.improvedbackpacks_addon.pocket_sewing=Может быть пришит к рюкзаку на Швейном столе
+
+tooltip.improvedbackpacks_addon.backpack.tiny_pockets=Малых карманов: %s/%s
+tooltip.improvedbackpacks_addon.backpack.medium_pockets=Средних карманов: %s/%s
+tooltip.improvedbackpacks_addon.backpack.large_pockets=Больших карманов: %s/%s
+tooltip.improvedbackpacks_addon.backpack.rename=Присесть + ПКМ на воздух, чтобы переименовать
+tooltip.improvedbackpacks_addon.backpack.place=Присесть + ПКМ по блоку, чтобы поставить
+
+itemGroup.improvedbackpacks_addon=Дополнение Improved Backpacks
+
+gui.improvedbackpacks_addon.config=Настройки дополнения
+gui.improvedbackpacks_addon.original_config=Improved Backpacks Settings
+gui.improvedbackpacks_addon.original_config_missing=Не удалось найти конфигурацию оригинального мода.
+
+jei.description.improvedbackpacks_addon.washed_cleaned_hide=Если вымыть очищенную шкуру в котле с водой, получится вымытая шкура.
+jei.description.improvedbackpacks_addon.tanned_leather_leather_bonemeal=Если замочить кожу в котле с водой, костной мукой и древесным углём, получится дублёная кожа.
+jei.description.improvedbackpacks_addon.tanned_leather_leather_bark=Если замочить кожу в котле с водой и корой дерева, получится дублёная кожа.
